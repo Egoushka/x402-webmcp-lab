@@ -1,4 +1,4 @@
-> **Archived 2026-12-06.** x402-webmcp-lab was an x402 and WebMCP experiment. Folded into Egoushka/lab (x402-webmcp-lab/) on 2026-12-06; full history stays here.
+> **Archived 2026-12-06.** x402-webmcp-lab was a demo of an AI agent paying per call for a WebMCP tool with x402 (test chain only). Folded into Egoushka/lab (x402-webmcp-lab/) on 2026-12-06; full history stays here.
 
 # x402-webmcp-lab
 
