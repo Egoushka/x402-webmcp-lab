@@ -1,3 +1,5 @@
+> **Archived 2026-12-06.** x402-webmcp-lab was an x402 and WebMCP experiment. Folded into Egoushka/lab (x402-webmcp-lab/) on 2026-12-06; full history stays here.
+
 # x402-webmcp-lab
 
 Can an AI agent pay per call for a tool that a web page exposes over WebMCP, using x402, with no human in the loop?
